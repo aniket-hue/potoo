@@ -1,0 +1,4 @@
+Interface icons: Solar Icon Set (Linear) by 480 Design.
+Licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Source: https://github.com/480-Design/Solar-Icon-Set
+Changes: renamed and converted to PNG.
