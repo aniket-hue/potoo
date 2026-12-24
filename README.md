@@ -18,9 +18,9 @@ A potoo is a bird with huge eyes that sits very still and watches.
 
 ## Install
 
-You need macOS 14 or newer and Xcode or its command line tools (`xcode-select --install`).
+You need macOS 14 or newer, on Apple silicon or Intel.
 
-With [Homebrew](https://brew.sh), which builds it on your Mac:
+With [Homebrew](https://brew.sh), which downloads the ready-made app:
 
 ```sh
 brew tap aniket-hue/potoo https://github.com/aniket-hue/potoo
@@ -28,7 +28,7 @@ brew install aniket-hue/potoo/potoo
 potoo
 ```
 
-Or build it yourself from the project folder:
+Or build it yourself from the project folder, with Xcode 16 or newer or its command line tools:
 
 ```sh
 sh build.sh && open Potoo.app

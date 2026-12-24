@@ -1,15 +1,15 @@
 class Potoo < Formula
   desc "Calm Mac app for reviewing GitHub pull requests"
   homepage "https://github.com/aniket-hue/potoo"
-  url "https://github.com/aniket-hue/potoo.git", tag: "v0.1.0"
+  url "https://github.com/aniket-hue/potoo/releases/download/v0.1.0/Potoo.zip"
+  sha256 "0a325b8ae4b7c16c94846ccfab869ed5d3ce2ad2cb1d6eb6f478e817081812ce"
   license all_of: ["MIT", "CC-BY-4.0", "OFL-1.1"]
-  head "https://github.com/aniket-hue/potoo.git", branch: "main"
 
   depends_on macos: :sonoma
 
   def install
-    system "sh", "build.sh"
-    prefix.install "Potoo.app"
+    # Homebrew unpacks the zip and steps inside Potoo.app.
+    (prefix/"Potoo.app").install "Contents"
     (bin/"potoo").write <<~SH
       #!/bin/sh
       exec open "#{opt_prefix}/Potoo.app"
